@@ -14,36 +14,26 @@
     --red:#8b1a1a;--red-lt:#faeaea;
   }
   body{font-family:"Inter",sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;padding:0 0 4rem}
-
-  /* HEADER */
   .exam-header{background:var(--navy);color:#fff;padding:1.75rem 2rem 1.5rem;position:relative}
   .exam-header::after{content:"";position:absolute;bottom:0;left:0;right:0;height:4px;background:var(--gold)}
-  .hinner{max-width:820px;margin:0 auto;display:grid;grid-template-columns:1fr auto;align-items:start;gap:1.5rem}
+  .hinner{max-width:820px;margin:0 auto}
   .etag{font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem}
   .etitle{font-family:"Crimson Pro",Georgia,serif;font-size:clamp(1.3rem,3vw,1.8rem);font-weight:600;line-height:1.2;margin-bottom:.3rem}
   .esub{font-size:.8rem;color:rgba(255,255,255,.5);margin-bottom:1rem}
   .meta-row{display:flex;flex-wrap:wrap;gap:.5rem}
   .mpill{font-size:.7rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);border-radius:3px;padding:.2rem .65rem;color:rgba(255,255,255,.65)}
-
-  /* PROGRESS */
   .prog-wrap{max-width:820px;margin:1.2rem auto 0;padding:0 2rem}
   .prog-top{display:flex;justify-content:space-between;font-size:.7rem;color:var(--ink-3);margin-bottom:.3rem}
   .prog-track{height:4px;background:var(--rule);border-radius:2px;overflow:hidden}
   .prog-fill{height:100%;background:var(--gold);border-radius:2px;transition:width .4s ease}
-
-  /* DOTS */
   .dots{max-width:820px;margin:.9rem auto 0;padding:0 2rem;display:flex;gap:.4rem}
   .dot{width:32px;height:32px;border-radius:50%;border:2px solid var(--rule);background:var(--white);font-size:.68rem;font-weight:600;color:var(--ink-3);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .2s;flex-shrink:0}
   .dot.active{border-color:var(--navy);background:var(--navy);color:#fff}
   .dot.ok{border-color:var(--green);background:var(--green-lt);color:var(--green)}
   .dot.fail{border-color:var(--red);background:var(--red-lt);color:var(--red)}
-
-  /* MAIN */
   .main{max-width:820px;margin:1.5rem auto 0;padding:0 2rem}
   .qcard{background:var(--white);border:1px solid var(--rule);border-radius:8px;overflow:hidden;display:none}
   .qcard.active{display:block}
-
-  /* SITUATION */
   .situation{background:#f0f3fa;border-left:4px solid var(--navy);border-radius:0 6px 6px 0;padding:1rem 1.1rem;margin:1.2rem 1.5rem 0;font-size:.875rem;line-height:1.72;color:var(--ink-2)}
   .situation-label{font-size:.67rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--navy);margin-bottom:.55rem}
   .situation p{margin-bottom:.5rem}
@@ -52,15 +42,11 @@
   .situation ul li{margin-bottom:.35rem}
   .situation em{font-style:italic;color:var(--ink)}
   .situation strong{font-weight:600;color:var(--ink)}
-
-  /* QUESTION */
   .qhead{padding:1.3rem 1.5rem .85rem}
   .qnum{font-size:.72rem;font-weight:600;color:var(--ink-3);margin-bottom:.45rem;letter-spacing:.03em}
   .qstem{font-family:"Crimson Pro",Georgia,serif;font-size:1.07rem;line-height:1.65;color:var(--ink)}
   .qstem strong{font-weight:600}
   .qstem em{font-style:italic}
-
-  /* OPTIONS */
   .qbody{padding:.85rem 1.5rem 1.3rem}
   .opt{display:flex;align-items:flex-start;gap:.7rem;padding:.65rem .85rem;border:1.5px solid var(--rule);border-radius:5px;margin-bottom:.45rem;cursor:pointer;transition:border-color .15s,background .15s;user-select:none;width:100%;text-align:left;background:var(--white);font-family:"Inter",sans-serif}
   .opt:last-of-type{margin-bottom:0}
@@ -76,8 +62,6 @@
   .otext{font-size:.875rem;line-height:1.6;color:var(--ink-2);padding-top:.05rem}
   .opt.cor .otext{color:var(--green);font-weight:500}
   .opt.wrg .otext{color:var(--red)}
-
-  /* ACTIONS */
   .acts{display:flex;align-items:center;gap:.7rem;margin-top:1rem;flex-wrap:wrap}
   .bcheck{padding:.55rem 1.35rem;background:var(--navy);color:#fff;font-size:.8rem;font-weight:500;border:none;border-radius:4px;cursor:pointer;transition:background .15s,opacity .15s;font-family:"Inter",sans-serif}
   .bcheck:disabled{opacity:.3;cursor:not-allowed}
@@ -87,16 +71,12 @@
   .rbadge{font-size:.74rem;font-weight:600;padding:.28rem .65rem;border-radius:3px;display:none}
   .rbadge.ok{display:inline-block;background:var(--green-lt);color:var(--green)}
   .rbadge.fail{display:inline-block;background:var(--red-lt);color:var(--red)}
-
-  /* EXPLANATION */
   .exp{display:none;margin-top:1rem;padding:.9rem 1rem .95rem;background:var(--bg);border-left:3px solid var(--gold);border-radius:0 4px 4px 0}
   .exp.vis{display:block}
   .explbl{font-size:.67rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--gold);margin-bottom:.38rem}
   .exptext{font-size:.855rem;line-height:1.7;color:var(--ink-2)}
   .exptext strong{color:var(--ink);font-weight:600}
   .exptext em{font-style:italic}
-
-  /* FINAL */
   .final{display:none;background:var(--navy);color:#fff;border-radius:8px;padding:2.25rem 2rem;text-align:center;margin-top:1.5rem}
   .final.vis{display:block}
   .fscore{font-family:"Crimson Pro",serif;font-size:3.2rem;font-weight:600;color:var(--gold);line-height:1}
@@ -109,9 +89,7 @@
   .fstat-l{font-size:.7rem;color:rgba(255,255,255,.35);margin-top:.15rem}
   .breset{padding:.6rem 1.5rem;background:transparent;color:#fff;font-size:.8rem;font-weight:500;border:1.5px solid rgba(255,255,255,.28);border-radius:4px;cursor:pointer;font-family:"Inter",sans-serif;transition:background .15s}
   .breset:hover{background:rgba(255,255,255,.08)}
-
   @media(max-width:540px){
-    .hinner{grid-template-columns:1fr}
     .main,.prog-wrap,.dots{padding:0 1rem}
     .qhead,.qbody{padding-left:1rem;padding-right:1rem}
     .situation{margin-left:1rem;margin-right:1rem}
@@ -122,51 +100,43 @@
 
 <header class="exam-header">
   <div class="hinner">
-    <div>
-      <p class="etag">EBR Secundaria &middot; &Aacute;rea: Ingl&eacute;s como Lengua Extranjera</p>
-      <h1 class="etitle">Exercises Class 13</h1>
-      <p class="esub">Listening Sub-skills I &mdash; Questions 11&ndash;15 &middot; Inferring Information &middot; Inferring Attitude &middot; Detecting Connectors</p>
-      <div class="meta-row">
-        <span class="mpill">5 questions</span>
-        <span class="mpill">Read carefully before answering</span>
-        <span class="mpill">Field &middot; Rost &middot; MINEDU 2018&ndash;2025</span>
-      </div>
+    <p class="etag">EBR Secundaria &middot; &Aacute;rea: Ingl&eacute;s como Lengua Extranjera</p>
+    <h1 class="etitle">Exercises Class 13</h1>
+    <p class="esub">Listening Sub-skills I &mdash; Questions 11&ndash;15 &middot; Inferring Attitude &middot; Detecting Connectors &middot; Predicting Content</p>
+    <div class="meta-row">
+      <span class="mpill">5 questions</span>
+      <span class="mpill">Read carefully before answering</span>
     </div>
   </div>
 </header>
 
 <div class="prog-wrap">
-  <div class="prog-top">
-    <span id="plbl">Question 11 of 15</span>
-    <span id="ppct">20%</span>
-  </div>
+  <div class="prog-top"><span id="plbl">Question 11 of 15</span><span id="ppct">20%</span></div>
   <div class="prog-track"><div class="prog-fill" id="pfill" style="width:20%"></div></div>
 </div>
 
 <div class="dots">
-  <div class="dot active" id="d1">11</div>
-  <div class="dot" id="d2">12</div>
-  <div class="dot" id="d3">13</div>
-  <div class="dot" id="d4">14</div>
-  <div class="dot" id="d5">15</div>
+  <div class="dot active" id="d1">11</div><div class="dot" id="d2">12</div><div class="dot" id="d3">13</div><div class="dot" id="d4">14</div><div class="dot" id="d5">15</div>
 </div>
 
 <main class="main">
 
-<!-- Q1 (Question 11) -->
+<!-- Q1 (11) — Antonio — Inferring Attitude — A -->
 <div class="qcard active" id="q1">
   <div class="situation">
     <div class="situation-label">Read the following situation and answer question 11</div>
-    <p>Eulogio wants his third-grade students to infer information from the audio of a story.</p>
+    <p>Antonio wants to help his students develop their listening skills. For this purpose, they will listen to an interview of a celebrity. The teacher asks the students to listen to an audio three times with different purposes:</p>
+    <ul>
+      <li><strong>First listening:</strong> The students listen to recognize the type of oral interaction, as well as the roles of the speakers in the audio.</li>
+      <li><strong>Second listening:</strong> The teacher asks the students to identify some of the questions used in the audio.</li>
+      <li><strong>Third listening:</strong> The students listen to analyze the reporter&rsquo;s mood while asking the questions and try to identify the celebrity&rsquo;s reaction when answering.</li>
+    </ul>
   </div>
-  <div class="qhead">
-    <p class="qnum">Question 11</p>
-    <p class="qstem">Which of the following activities develops that skill appropriately?</p>
-  </div>
+  <div class="qhead"><p class="qnum">Question 11</p><p class="qstem">Which of the following listening skills is involved in the <strong>third listening</strong> of the sequence?</p></div>
   <div class="qbody">
-    <button class="opt" onclick="sel(this,'q1','A')"><span class="obadge">a</span><span class="otext">Ask the students to pay attention to the expressions the characters used in the story. Encourage the students to say if the characters know each other and explain why.</span></button>
-    <button class="opt" onclick="sel(this,'q1','B')"><span class="obadge">b</span><span class="otext">Ask the students to take notes on the most important ideas included in the story. Encourage the students to write a summary including that information.</span></button>
-    <button class="opt" onclick="sel(this,'q1','C')"><span class="obadge">c</span><span class="otext">Ask the students to choose the moment from the story they liked or didn&rsquo;t like the most. Encourage the students to support their ideas.</span></button>
+    <button class="opt" onclick="sel(this,'q1','A')"><span class="obadge">a</span><span class="otext">Inferring attitude.</span></button>
+    <button class="opt" onclick="sel(this,'q1','B')"><span class="obadge">b</span><span class="otext">Detecting connectors.</span></button>
+    <button class="opt" onclick="sel(this,'q1','C')"><span class="obadge">c</span><span class="otext">Deducing meaning from context.</span></button>
     <div class="acts">
       <button class="bcheck" id="q1-btn" disabled onclick="chk('q1','A',1)">Check answer</button>
       <span class="rbadge" id="q1-rb"></span>
@@ -174,31 +144,26 @@
     </div>
     <div class="exp" id="q1-exp">
       <p class="explbl">Correct answer: a &mdash; Explanation</p>
-      <p class="exptext">Pedir a los estudiantes que analicen las expresiones de los personajes y deduzcan si se conocen entre s&iacute; y por qu&eacute; los obliga a ir m&aacute;s all&aacute; de lo expl&iacute;cito en el audio, interpretando pistas impl&iacute;citas del lenguaje para llegar a una conclusi&oacute;n, que es exactamente <strong>inferring information</strong>. La opci&oacute;n b no aplica porque tomar notas de las ideas principales y escribir un resumen es <em>listening for details/gist</em>, informaci&oacute;n expl&iacute;cita. La opci&oacute;n c tampoco aplica porque elegir un momento favorito y justificarlo es una actividad de opini&oacute;n personal y pensamiento cr&iacute;tico, no de inferencia a partir del audio. <strong>(A37-EBRS-11-MINEDU)</strong></p>
+      <p class="exptext">En el tercer listening los estudiantes deben analizar el estado de &aacute;nimo del reportero e identificar la reacci&oacute;n de la celebridad, lo cual exige interpretar emociones no expl&iacute;citamente declaradas, que es <strong>inferring attitude</strong>. No es <em>detecting connectors</em> (b) porque eso implica identificar palabras de enlace discursivo, y no es <em>deducing meaning from context</em> (c) porque eso se refiere a inferir el significado de palabras desconocidas. <strong>(evaluaci&oacute;n 2018)</strong></p>
     </div>
   </div>
 </div>
 
-<!-- Q2 (Question 12) -->
+<!-- Q2 (12) — Mrs. Torres — Detecting Connectors — B -->
 <div class="qcard" id="q2">
   <div class="situation">
     <div class="situation-label">Read the following situation and answer question 12</div>
-    <p>Ronald&rsquo;s students are going to listen to the recording of the following telephone conversation between two people:</p>
-    <p><em>A: Hi, Dan, I didn&rsquo;t see you in class today. Are you still sick?<br>
-    B: Hi, Susan. Yes, I&rsquo;m still sick. I have a fever.<br>
-    A: Oh! That&rsquo;s too bad.<br>
-    B: That&rsquo;s okay. Thanks for calling.<br>
-    A: No problem. I&rsquo;ll stop by your place later. We have a new biology assignment.</em></p>
-    <p>Ronald wants to take advantage of this conversation to help his students develop the listening skill <strong>inferring meaning</strong>.</p>
+    <p>Mrs. Torres wants to help her students develop their listening skills. She has planned the following sequence:</p>
+    <ul>
+      <li>The students listen to an audio about a trip. The speaker says: <em>&ldquo;The hotel was fully booked. However, we managed to find a nice apartment nearby.&rdquo;</em></li>
+      <li>After listening, the teacher asks students to raise their hand every time they hear a word that signals contrast between two ideas.</li>
+    </ul>
   </div>
-  <div class="qhead">
-    <p class="qnum">Question 12</p>
-    <p class="qstem">Which of the following strategies is appropriate to achieve Ronald&rsquo;s goal?</p>
-  </div>
+  <div class="qhead"><p class="qnum">Question 12 <span style="font-weight:400;color:var(--ink-3)">&middot; practice exercise</span></p><p class="qstem">Which listening skill does the teacher want her students to develop?</p></div>
   <div class="qbody">
-    <button class="opt" onclick="sel(this,'q2','A')"><span class="obadge">a</span><span class="otext">Ask the students the following two questions: Who is sick? What subject do they have an assignment in?</span></button>
-    <button class="opt" onclick="sel(this,'q2','B')"><span class="obadge">b</span><span class="otext">Have the students figure out the relationship between the speakers and the place where Dan is at the moment of speaking.</span></button>
-    <button class="opt" onclick="sel(this,'q2','C')"><span class="obadge">c</span><span class="otext">Tell the students to listen to the recording and then discuss with a classmate what the general idea of the conversation is.</span></button>
+    <button class="opt" onclick="sel(this,'q2','A')"><span class="obadge">a</span><span class="otext">Listening for gist.</span></button>
+    <button class="opt" onclick="sel(this,'q2','B')"><span class="obadge">b</span><span class="otext">Detecting connectors.</span></button>
+    <button class="opt" onclick="sel(this,'q2','C')"><span class="obadge">c</span><span class="otext">Inferring attitude.</span></button>
     <div class="acts">
       <button class="bcheck" id="q2-btn" disabled onclick="chk('q2','B',2)">Check answer</button>
       <span class="rbadge" id="q2-rb"></span>
@@ -206,106 +171,77 @@
     </div>
     <div class="exp" id="q2-exp">
       <p class="explbl">Correct answer: b &mdash; Explanation</p>
-      <p class="exptext">Pedir a los estudiantes que deduzcan la relaci&oacute;n entre los hablantes y el lugar donde est&aacute; Dan en el momento de la llamada exige interpretar pistas impl&iacute;citas del audio (el tono, las expresiones usadas, el contexto) para llegar a conclusiones que no est&aacute;n expresamente dichas, que es exactamente el <strong>inferring meaning</strong>. La opci&oacute;n a no aplica porque preguntar qui&eacute;n est&aacute; enfermo y en qu&eacute; materia tienen tarea son datos expl&iacute;citos en el audio (<em>listening for specific information</em>). La opci&oacute;n c tampoco aplica porque discutir la idea general de la conversaci&oacute;n es <em>listening for gist</em>, no inferencia. <strong>(evaluaci&oacute;n 2018)</strong></p>
+      <p class="exptext">Identificar auditivamente el marcador &ldquo;however&rdquo;, que se&ntilde;ala contraste entre dos ideas, es exactamente <strong>detecting connectors</strong>. La opci&oacute;n a es <em>listening for gist</em>, y la opci&oacute;n c es <em>inferring attitude</em>.</p>
     </div>
   </div>
 </div>
 
-<!-- Q3 (Question 13) -->
+<!-- Q3 (13) — Mr. Ramos — Detecting Connectors — C -->
 <div class="qcard" id="q3">
   <div class="situation">
     <div class="situation-label">Read the following situation and answer question 13</div>
-    <p>Keyla wants to help her fourth-grade students develop their listening skills. With that purpose in mind, she has brought the audio of a radio interview with a famous actress. Here is the transcript of the audio she will play:</p>
-    <p><em>Interviewer: Hi, everyone. I&rsquo;m Marcos Osorio. Joining me this evening is the recent winner of the Silver Drama award, Stephanie Smith. Good evening, Stephanie. Welcome to the show.<br>
-    Stephanie: Good evening, Marcos and everyone. I haven&rsquo;t been to a radio show for ages, so it&rsquo;s a pleasure to be here with you.<br>
-    Interviewer: The pleasure is all mine, Stephanie. Tell us what you are up to these days.<br>
-    Stephanie: For the past six months, I&rsquo;ve been working non-stop for my upcoming movie, so I&rsquo;ve been really busy.<br>
-    Interviewer: I know! This is quite a departure for you, isn&rsquo;t it? You&rsquo;ve been a theater performer since 2010, and now you&rsquo;re starring a movie for the first time. What about this new experience?<br>
-    Stephanie: It&rsquo;s a wonderful experience! Working in different sets, traveling a lot and sharing so much time with experienced actors is awesome. I&rsquo;m really satisfied.<br>
-    Interviewer: If you had to choose between movies or theater, which one would you choose?<br>
-    Stephanie: That&rsquo;s a very difficult question! I guess, if I had to choose one, it would be theater.<br>
-    Interviewer: And when is the movie going to be released?<br>
-    Stephanie: Pretty soon! In December, so you&rsquo;d better be ready&hellip;</em></p>
-    <p>Now, Keyla wants her students to develop their listening skill <strong>Inferring information</strong>.</p>
+    <p>Mr. Ramos wants his students to recognize sequence connectors in a recipe audio: <em>&ldquo;First, mix the flour and sugar. Then, add the eggs. Finally, bake for twenty minutes.&rdquo;</em></p>
   </div>
-  <div class="qhead">
-    <p class="qnum">Question 13</p>
-    <p class="qstem">Which of the following questions is it <strong>more</strong> appropriate to ask in order to achieve Keyla&rsquo;s purpose?</p>
-  </div>
+  <div class="qhead"><p class="qnum">Question 13 <span style="font-weight:400;color:var(--ink-3)">&middot; practice exercise</span></p><p class="qstem">Which of the following activities is it <strong>more</strong> appropriate to carry out?</p></div>
   <div class="qbody">
-    <button class="opt" onclick="sel(this,'q3','A')"><span class="obadge">a</span><span class="otext">How does Stephanie feel about acting?</span></button>
-    <button class="opt" onclick="sel(this,'q3','B')"><span class="obadge">b</span><span class="otext">How experienced is Stephanie at acting?</span></button>
-    <button class="opt" onclick="sel(this,'q3','C')"><span class="obadge">c</span><span class="otext">How long has Stephanie worked non-stop?</span></button>
+    <button class="opt" onclick="sel(this,'q3','A')"><span class="obadge">a</span><span class="otext">Ask the students to predict which ingredients they think will be used, before listening to the audio.</span></button>
+    <button class="opt" onclick="sel(this,'q3','B')"><span class="obadge">b</span><span class="otext">Ask the students to infer whether the speaker enjoys cooking, based on his tone of voice.</span></button>
+    <button class="opt" onclick="sel(this,'q3','C')"><span class="obadge">c</span><span class="otext">Give the students a gapped transcript and ask them to fill in the connectors while listening.</span></button>
     <div class="acts">
-      <button class="bcheck" id="q3-btn" disabled onclick="chk('q3','A',3)">Check answer</button>
+      <button class="bcheck" id="q3-btn" disabled onclick="chk('q3','C',3)">Check answer</button>
       <span class="rbadge" id="q3-rb"></span>
       <button class="bnext" id="q3-nx" onclick="goTo(4)">Next &rarr;</button>
     </div>
     <div class="exp" id="q3-exp">
-      <p class="explbl">Correct answer: a &mdash; Explanation</p>
-      <p class="exptext">Preguntar &ldquo;How does Stephanie feel about acting?&rdquo; exige que los estudiantes infieran una emoci&oacute;n que no est&aacute; dicha directamente, sino que deben deducirla interpretando expresiones como &ldquo;It&rsquo;s a wonderful experience&rdquo;, &ldquo;I&rsquo;m really satisfied&rdquo; o &ldquo;it would be theater&rdquo;. Eso es exactamente <strong>inferring information</strong>: ir m&aacute;s all&aacute; de lo literal. En cambio, las opciones b y c son datos expl&iacute;citos en el audio: la experiencia de Stephanie est&aacute; mencionada directamente (&ldquo;theater performer since 2010&rdquo;) y el tiempo trabajando tambi&eacute;n (&ldquo;for the past six months&rdquo;), ambas son <em>listening for specific information</em>, no inferencia. <strong>(evaluaci&oacute;n 2021)</strong></p>
+      <p class="explbl">Correct answer: c &mdash; Explanation</p>
+      <p class="exptext">Completar los espacios de &ldquo;first, then, finally&rdquo; mientras se escucha exige identificar los marcadores de secuencia, que es la esencia de <strong>detecting connectors</strong>. La opci&oacute;n a es <em>predicting content</em>, y la opci&oacute;n b es <em>inferring attitude</em>.</p>
     </div>
   </div>
 </div>
 
-<!-- Q4 (Question 14) -->
+<!-- Q4 (14) — Diego — Detecting Connectors — C -->
 <div class="qcard" id="q4">
   <div class="situation">
     <div class="situation-label">Read the following situation and answer question 14</div>
-    <p>Antonio wants to help his students develop their listening skills. For this purpose, they will listen to an interview of a celebrity. He has designed the following listening activity:</p>
-    <p>The teacher asks the students to listen to an audio. They will listen three times with different purposes:</p>
-    <ul>
-      <li><strong>First listening:</strong> The students listen to recognize the type of oral interaction, as well as the roles of the speakers in the audio. They check their findings in pairs and volunteer to share their answers with the whole class.</li>
-      <li><strong>Second listening:</strong> The teacher asks the students to identify some of the questions used in the audio. Then, in pairs, they compare the questions they got.</li>
-      <li><strong>Third listening:</strong> The students listen to analyze the reporter&rsquo;s mood while asking the questions. Also, they try to identify the celebrity&rsquo;s reaction when answering the questions.</li>
-    </ul>
+    <p>Diego&rsquo;s students are going to listen to the following sentence: <em>&ldquo;He didn&rsquo;t study for the exam. As a result, he got a low grade.&rdquo;</em></p>
+    <p>Before listening, Diego gives the following instructions: <em>&ldquo;Listen to the sentence once and answer: What word shows that the second idea is a consequence of the first one?&rdquo;</em></p>
   </div>
-  <div class="qhead">
-    <p class="qnum">Question 14</p>
-    <p class="qstem">Which of the following listening skills is involved in the <strong>third listening</strong> of the sequence?</p>
-  </div>
+  <div class="qhead"><p class="qnum">Question 14 <span style="font-weight:400;color:var(--ink-3)">&middot; practice exercise</span></p><p class="qstem">Which skill is the teacher trying to develop with his question?</p></div>
   <div class="qbody">
-    <button class="opt" onclick="sel(this,'q4','A')"><span class="obadge">a</span><span class="otext">Inferring attitude.</span></button>
-    <button class="opt" onclick="sel(this,'q4','B')"><span class="obadge">b</span><span class="otext">Detecting connectors.</span></button>
-    <button class="opt" onclick="sel(this,'q4','C')"><span class="obadge">c</span><span class="otext">Deducing meaning from context.</span></button>
+    <button class="opt" onclick="sel(this,'q4','A')"><span class="obadge">a</span><span class="otext">Listening for details.</span></button>
+    <button class="opt" onclick="sel(this,'q4','B')"><span class="obadge">b</span><span class="otext">Inferring attitude.</span></button>
+    <button class="opt" onclick="sel(this,'q4','C')"><span class="obadge">c</span><span class="otext">Detecting connectors.</span></button>
     <div class="acts">
-      <button class="bcheck" id="q4-btn" disabled onclick="chk('q4','A',4)">Check answer</button>
+      <button class="bcheck" id="q4-btn" disabled onclick="chk('q4','C',4)">Check answer</button>
       <span class="rbadge" id="q4-rb"></span>
       <button class="bnext" id="q4-nx" onclick="goTo(5)">Next &rarr;</button>
     </div>
     <div class="exp" id="q4-exp">
-      <p class="explbl">Correct answer: a &mdash; Explanation</p>
-      <p class="exptext">En el tercer listening los estudiantes deben analizar el estado de &aacute;nimo del reportero mientras hace las preguntas e identificar la reacci&oacute;n de la celebridad al responderlas, lo cual exige interpretar emociones y actitudes que no est&aacute;n expl&iacute;citamente declaradas en el audio sino que deben deducirse del tono, las palabras y el contexto, que es exactamente el <strong>inferring attitude</strong>. No es <em>detecting connectors</em> (b) porque eso implica identificar palabras de enlace discursivo, y no es <em>deducing meaning from context</em> (c) porque eso se refiere a inferir el significado de palabras desconocidas, no a interpretar actitudes o emociones de los hablantes. <strong>(evaluaci&oacute;n 2018)</strong></p>
+      <p class="explbl">Correct answer: c &mdash; Explanation</p>
+      <p class="exptext">Identificar el conector &ldquo;as a result&rdquo;, que marca causa-consecuencia, es <strong>detecting connectors</strong>. La opci&oacute;n a no pide un dato puntual, y la opci&oacute;n b no pide interpretar una emoci&oacute;n.</p>
     </div>
   </div>
 </div>
 
-<!-- Q5 (Question 15) — ejercicio de práctica adicional, sin código de examen -->
+<!-- Q5 (15) — Camila — Predicting Content — A -->
 <div class="qcard" id="q5">
   <div class="situation">
     <div class="situation-label">Read the following situation and answer question 15</div>
-    <p>Mrs. Torres wants to help her students develop their listening skills. She has planned the following sequence:</p>
-    <ul>
-      <li>The students listen to an audio about a trip. The speaker says: <em>&ldquo;The hotel was fully booked. However, we managed to find a nice apartment nearby.&rdquo;</em></li>
-      <li>After listening, the teacher asks students to raise their hand every time they hear a word that signals contrast between two ideas.</li>
-    </ul>
+    <p>Camila wants her students to develop their listening skill <strong>predicting content</strong>. Before playing an audio titled <em>&ldquo;A Job Interview,&rdquo;</em> she shows only the title to the class and organizes them in pairs.</p>
   </div>
-  <div class="qhead">
-    <p class="qnum">Question 15 <span style="font-weight:400;color:var(--ink-3)">&middot; practice exercise</span></p>
-    <p class="qstem">Which listening skill does the teacher want her students to develop?</p>
-  </div>
+  <div class="qhead"><p class="qnum">Question 15 <span style="font-weight:400;color:var(--ink-3)">&middot; practice exercise</span></p><p class="qstem">Which of the following activities is it <strong>more</strong> appropriate to carry out?</p></div>
   <div class="qbody">
-    <button class="opt" onclick="sel(this,'q5','A')"><span class="obadge">a</span><span class="otext">Listening for gist.</span></button>
-    <button class="opt" onclick="sel(this,'q5','B')"><span class="obadge">b</span><span class="otext">Detecting connectors.</span></button>
-    <button class="opt" onclick="sel(this,'q5','C')"><span class="obadge">c</span><span class="otext">Inferring attitude.</span></button>
+    <button class="opt" onclick="sel(this,'q5','A')"><span class="obadge">a</span><span class="otext">Ask the students to write 5 words they expect to hear during the interview, before listening to the audio.</span></button>
+    <button class="opt" onclick="sel(this,'q5','B')"><span class="obadge">b</span><span class="otext">Ask the students to listen to the full audio and then summarize the interviewer&rsquo;s purpose.</span></button>
+    <button class="opt" onclick="sel(this,'q5','C')"><span class="obadge">c</span><span class="otext">Ask the students to identify the contrast connectors used by the interviewer.</span></button>
     <div class="acts">
-      <button class="bcheck" id="q5-btn" disabled onclick="chk('q5','B',5)">Check answer</button>
+      <button class="bcheck" id="q5-btn" disabled onclick="chk('q5','A',5)">Check answer</button>
       <span class="rbadge" id="q5-rb"></span>
       <button class="bnext" id="q5-nx" onclick="showFinal()">See results &rarr;</button>
     </div>
     <div class="exp" id="q5-exp">
-      <p class="explbl">Correct answer: b &mdash; Explanation</p>
-      <p class="exptext">Identificar auditivamente el marcador &ldquo;however&rdquo;, que se&ntilde;ala una relaci&oacute;n de contraste entre dos ideas, es exactamente la habilidad de <strong>detecting connectors</strong>. La opci&oacute;n a no aplica porque resumir el tema general del audio corresponde a <em>listening for gist</em>, no a la identificaci&oacute;n de conectores. La opci&oacute;n c tampoco aplica porque deducir un estado emocional a partir del tono es <em>inferring attitude</em>, no reconocimiento de marcadores discursivos.</p>
+      <p class="explbl">Correct answer: a &mdash; Explanation</p>
+      <p class="exptext">Usar el t&iacute;tulo como andamiaje para anticipar vocabulario antes de la escucha es <strong>predicting content</strong>. La opci&oacute;n b es <em>listening for gist</em> (ocurre despu&eacute;s de escuchar todo el audio), y la opci&oacute;n c es <em>detecting connectors</em>.</p>
     </div>
   </div>
 </div>
@@ -326,7 +262,7 @@
 
 <script>
 const ans={};
-const cor={q1:"A",q2:"B",q3:"A",q4:"A",q5:"B"};
+const cor={q1:"A",q2:"B",q3:"C",q4:"C",q5:"A"};
 
 function sel(el,qid,letter){
   const c=document.getElementById(qid);
@@ -336,7 +272,6 @@ function sel(el,qid,letter){
   ans[qid]=letter;
   document.getElementById(qid+"-btn").disabled=false;
 }
-
 function chk(qid,correct,n){
   const c=document.getElementById(qid);
   if(c.classList.contains("locked"))return;
@@ -357,7 +292,6 @@ function chk(qid,correct,n){
   document.getElementById(qid+"-nx").style.display="inline-block";
   document.getElementById("d"+n).className="dot "+(isOk?"ok":"fail");
 }
-
 function goTo(n){
   document.querySelectorAll(".qcard").forEach(c=>c.classList.remove("active"));
   document.getElementById("q"+n).classList.add("active");
@@ -371,7 +305,6 @@ function goTo(n){
   document.getElementById("ppct").textContent=pct+"%";
   window.scrollTo({top:0,behavior:"smooth"});
 }
-
 function showFinal(){
   document.querySelectorAll(".qcard").forEach(c=>c.classList.remove("active"));
   document.getElementById("pfill").style.width="100%";
@@ -388,7 +321,6 @@ function showFinal(){
   document.getElementById("final").classList.add("vis");
   window.scrollTo({top:0,behavior:"smooth"});
 }
-
 function resetAll(){
   Object.keys(ans).forEach(k=>delete ans[k]);
   for(let i=1;i<=5;i++){
